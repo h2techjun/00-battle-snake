@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="gg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#bb88ff"/>
+      <stop offset="100%" stop-color="#4400cc"/>
+    </linearGradient>
+    <linearGradient id="gf" x1="0%" y1="0%" x2="60%" y2="100%">
+      <stop offset="0%" stop-color="#ddbfff"/>
+      <stop offset="100%" stop-color="#6622ee"/>
+    </linearGradient>
+  </defs>
+  <!-- shadow -->
+  <ellipse cx="33" cy="58" rx="17" ry="4" fill="#000" opacity="0.25"/>
+  <!-- outline -->
+  <polygon points="32,3 55,22 48,58 16,58 9,22" fill="#220066"/>
+  <!-- main body -->
+  <polygon points="32,6 52,23 46,56 18,56 12,23" fill="url(#gg)"/>
+  <!-- top face (lighter) -->
+  <polygon points="32,6 52,23 32,30 12,23" fill="#cc99ff" opacity="0.7"/>
+  <!-- right facet -->
+  <polygon points="52,23 46,56 32,30" fill="#330099" opacity="0.55"/>
+  <!-- left facet highlight -->
+  <polygon points="12,23 18,56 32,30" fill="#aa66ff" opacity="0.4"/>
+  <!-- center highlight line -->
+  <line x1="32" y1="6" x2="32" y2="30" stroke="#ffffff" stroke-width="1.5" opacity="0.45"/>
+  <!-- shine -->
+  <ellipse cx="24" cy="17" rx="7" ry="4" fill="white" opacity="0.70" transform="rotate(-20,24,17)"/>
+  <circle cx="28" cy="13" r="2.5" fill="white" opacity="0.55"/>
+</svg>

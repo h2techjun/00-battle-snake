@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <radialGradient id="iceg" cx="40%" cy="30%" r="65%">
+      <stop offset="0%" stop-color="#ffe4f0"/>
+      <stop offset="100%" stop-color="#ff77bb"/>
+    </radialGradient>
+    <linearGradient id="coneg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffe4b5"/>
+      <stop offset="100%" stop-color="#c8830a"/>
+    </linearGradient>
+  </defs>
+  <!-- shadow -->
+  <ellipse cx="32" cy="61" rx="12" ry="3.5" fill="#000" opacity="0.22"/>
+  <!-- cone outline -->
+  <polygon points="32,60 16,34 48,34" fill="#7a4400"/>
+  <!-- cone body -->
+  <polygon points="32,58 17,34 47,34" fill="url(#coneg)"/>
+  <!-- cone waffle lines diagonal 1 -->
+  <line x1="17" y1="34" x2="32" y2="58" stroke="#c8830a" stroke-width="1.5" opacity="0.5"/>
+  <line x1="22" y1="34" x2="36" y2="56" stroke="#c8830a" stroke-width="1.2" opacity="0.5"/>
+  <line x1="28" y1="34" x2="40" y2="52" stroke="#c8830a" stroke-width="1.2" opacity="0.5"/>
+  <line x1="34" y1="34" x2="44" y2="48" stroke="#c8830a" stroke-width="1.2" opacity="0.5"/>
+  <line x1="40" y1="34" x2="46" y2="42" stroke="#c8830a" stroke-width="1.2" opacity="0.5"/>
+  <!-- cone waffle lines horizontal -->
+  <line x1="18" y1="38" x2="46" y2="38" stroke="#c8830a" stroke-width="1.2" opacity="0.4"/>
+  <line x1="20" y1="44" x2="44" y2="44" stroke="#c8830a" stroke-width="1.2" opacity="0.4"/>
+  <line x1="24" y1="50" x2="40" y2="50" stroke="#c8830a" stroke-width="1.2" opacity="0.4"/>
+  <!-- scoop outline -->
+  <circle cx="32" cy="24" r="20" fill="#cc4488"/>
+  <!-- scoop main -->
+  <circle cx="32" cy="24" r="18" fill="url(#iceg)"/>
+  <!-- drip -->
+  <path d="M44,30 Q47,36 46,40 Q44,42 43,40 Q42,36 44,30Z" fill="#ffaadd" opacity="0.9"/>
+  <!-- sprinkles -->
+  <rect x="23" y="15" width="5" height="2" rx="1" fill="#ffee33" transform="rotate(-30,25.5,16)"/>
+  <rect x="33" y="12" width="5" height="2" rx="1" fill="#44ffaa" transform="rotate(10,35.5,13)"/>
+  <rect x="38" y="18" width="5" height="2" rx="1" fill="#4488ff" transform="rotate(35,40.5,19)"/>
+  <rect x="25" y="22" width="4" height="1.8" rx="0.9" fill="#ff4499" transform="rotate(-15,27,22.9)"/>
+  <rect x="35" y="26" width="4" height="1.8" rx="0.9" fill="#ffffff" transform="rotate(20,37,26.9)"/>
+  <!-- shine -->
+  <ellipse cx="22" cy="14" rx="7" ry="4" fill="white" opacity="0.72" transform="rotate(-30,22,14)"/>
+  <circle cx="25" cy="10" r="3" fill="white" opacity="0.55"/>
+</svg>

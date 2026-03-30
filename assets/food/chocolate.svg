@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="chg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#8B4513"/>
+      <stop offset="100%" stop-color="#4a1a00"/>
+    </linearGradient>
+    <linearGradient id="chf" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#c06020"/>
+      <stop offset="100%" stop-color="#7a3300"/>
+    </linearGradient>
+  </defs>
+  <!-- shadow -->
+  <ellipse cx="33" cy="57" rx="19" ry="4" fill="#000" opacity="0.22"/>
+  <!-- wrapper outline -->
+  <rect x="7" y="12" width="50" height="42" rx="6" fill="#2a0d00"/>
+  <!-- chocolate block -->
+  <rect x="9" y="13" width="46" height="40" rx="5" fill="url(#chg)"/>
+  <!-- top face highlight -->
+  <rect x="9" y="13" width="46" height="12" rx="5" fill="url(#chf)" opacity="0.6"/>
+  <!-- segment lines horizontal -->
+  <line x1="9" y1="28" x2="55" y2="28" stroke="#2a0d00" stroke-width="2.5" opacity="0.8"/>
+  <line x1="9" y1="40" x2="55" y2="40" stroke="#2a0d00" stroke-width="2.5" opacity="0.8"/>
+  <!-- segment lines vertical -->
+  <line x1="25" y1="13" x2="25" y2="53" stroke="#2a0d00" stroke-width="2.5" opacity="0.8"/>
+  <line x1="40" y1="13" x2="40" y2="53" stroke="#2a0d00" stroke-width="2.5" opacity="0.8"/>
+  <!-- segment highlights (top-left per block) -->
+  <rect x="11" y="15" width="12" height="11" rx="2" fill="#d07838" opacity="0.35"/>
+  <rect x="27" y="15" width="11" height="11" rx="2" fill="#d07838" opacity="0.35"/>
+  <rect x="42" y="15" width="11" height="11" rx="2" fill="#d07838" opacity="0.35"/>
+  <rect x="11" y="30" width="12" height="8" rx="2" fill="#d07838" opacity="0.20"/>
+  <rect x="27" y="30" width="11" height="8" rx="2" fill="#d07838" opacity="0.20"/>
+  <rect x="42" y="30" width="11" height="8" rx="2" fill="#d07838" opacity="0.20"/>
+  <!-- shine -->
+  <ellipse cx="20" cy="18" rx="9" ry="4" fill="white" opacity="0.45" transform="rotate(-10,20,18)"/>
+</svg>
